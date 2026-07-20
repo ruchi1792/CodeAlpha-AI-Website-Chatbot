@@ -258,13 +258,13 @@ This project helped me learn:
 
 # 👩‍💻 Author
 
-**Ruchita Deshmukh**
+**Ruchita Amey Deshmukh**
 
 **CodeAlpha Cloud Computing Internship**
 
 GitHub: https://github.com/ruchi1792
 
-LinkedIn: *(Add your LinkedIn profile link)*
+LinkedIn:(https://www.linkedin.com/in/ruchi1792/)
 
 ---
 
