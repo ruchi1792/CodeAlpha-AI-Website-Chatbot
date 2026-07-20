@@ -2,57 +2,57 @@
 
 ## 📌 Project Overview
 
-The **AI Website Chatbot** is a serverless chatbot developed as part of the **CodeAlpha Cloud Computing Internship – Task 4**. The chatbot provides instant responses to user queries using predefined question-answer pairs stored in Amazon DynamoDB.
+The **AI Website Chatbot** is a serverless chatbot developed as part of the **CodeAlpha Cloud Computing Internship – Task 4**.
 
-The frontend is built using **HTML, CSS, and JavaScript**, while the backend uses **AWS Lambda** integrated with **Amazon API Gateway**. The application is hosted on **Amazon S3** and accelerated using **Amazon CloudFront**.
+The chatbot provides instant responses to user queries using predefined question-answer pairs stored in **Amazon DynamoDB**. The frontend is built using **HTML, CSS, and JavaScript**, while the backend is powered by **AWS Lambda** and **Amazon API Gateway**.
 
 ---
 
-## 🎯 Objectives
+# 🎯 Objectives
 
 - Design an AI-powered chatbot using a retrieval-based model.
-- Provide instant responses to website users.
+- Enable instant responses to user queries.
 - Store chatbot responses in Amazon DynamoDB.
 - Integrate the chatbot with a website.
-- Deploy the application using AWS Cloud services.
-- Optimize the chatbot for fast and reliable responses.
+- Deploy the application using AWS Cloud.
+- Optimize chatbot performance and accuracy.
 
 ---
 
-# 🏗️ System Architecture
+# 🏗️ Architecture
 
-```
-                User
-                  │
-                  ▼
+```text
+                 User
+                   │
+                   ▼
      Website (HTML, CSS, JavaScript)
-                  │
-                  ▼
+                   │
+                   ▼
           Amazon API Gateway
-                  │
-                  ▼
+                   │
+                   ▼
            AWS Lambda (Python)
-                  │
-                  ▼
-         Amazon DynamoDB
-                  │
-                  ▼
-        Chatbot Response
+                   │
+                   ▼
+          Amazon DynamoDB
+                   │
+                   ▼
+            Chatbot Response
 ```
 
 ---
 
 # ☁️ AWS Services Used
 
-| AWS Service | Purpose |
-|-------------|---------|
+| Service | Purpose |
+|----------|---------|
 | AWS Lambda | Executes chatbot backend logic |
-| Amazon API Gateway | Provides REST API endpoint |
-| Amazon DynamoDB | Stores chatbot questions and answers |
+| Amazon API Gateway | Creates REST API |
+| Amazon DynamoDB | Stores chatbot responses |
 | Amazon S3 | Hosts the static website |
-| Amazon CloudFront | Delivers content with low latency |
-| AWS IAM | Manages access permissions |
-| Amazon CloudWatch | Logs and monitors Lambda execution |
+| Amazon CloudFront | Improves website performance |
+| AWS IAM | Access management |
+| Amazon CloudWatch | Monitoring and logging |
 
 ---
 
@@ -74,30 +74,18 @@ The frontend is built using **HTML, CSS, and JavaScript**, while the backend use
 
 # 📂 Project Structure
 
-```
-AI-Website-Chatbot/
+```text
+AI-Website-Chatbot
 │
-├── frontend/
+├── frontend
 │   ├── index.html
-│   ├── style.css
-│   └── script.js
+│   ├── script.js
+│   └── style.css
 │
-├── lambda/
+├── lambda
 │   └── lambda_function.py
 │
-├── Screenshots/
-│   ├── 01-homepage.png
-│   ├── 02-chatbot-response.png
-│   ├── 03-dynamodb-table.png
-│   ├── 04-lambda-function.png
-│   ├── 05-api-gateway.png
-│   ├── 06-s3-bucket.png
-│   ├── 07-s3-static-hosting.png
-│   ├── 08-cloudfront.png
-│   ├── 09-postman-api-test.png
-│   ├── 10-iam-role.png
-│   ├── 11-architecture-diagram.png
-│   └── 12-github-repository.png
+├── Screenshots
 │
 └── README.md
 ```
@@ -107,133 +95,150 @@ AI-Website-Chatbot/
 # 🚀 Features
 
 - AI-powered chatbot
-- Retrieval-based response model
-- Instant response to user queries
+- Retrieval-based response system
+- Instant responses
 - REST API integration
-- Serverless backend architecture
-- Static website hosting
-- Scalable and secure deployment
+- Serverless architecture
+- Cloud deployment
 - Easy to customize
 
 ---
 
-# ⚙️ How It Works
+# ⚙️ Project Workflow
 
 1. User opens the chatbot website.
-2. User enters a message.
-3. JavaScript sends the request to Amazon API Gateway.
-4. API Gateway invokes the AWS Lambda function.
-5. Lambda searches the user's question in Amazon DynamoDB.
+2. User enters a question.
+3. JavaScript sends the request to API Gateway.
+4. API Gateway invokes AWS Lambda.
+5. Lambda searches Amazon DynamoDB.
 6. DynamoDB returns the matching response.
-7. Lambda sends the response back through API Gateway.
-8. The chatbot displays the answer on the website.
+7. Lambda sends the response back to the website.
+8. The chatbot displays the answer.
 
 ---
 
 # 📸 Project Screenshots
 
-## Homepage
+## 1. Homepage
 
-<img src="Screenshots/01-homepage.png" width="800">
-
----
-
-## Chatbot Response
-
-<img src="Screenshots/02-chatbot-response.png" width="800">
+![Homepage](Screenshots/1-homepage.PNG)
 
 ---
 
-## Amazon DynamoDB
+## 2. Chatbot Response
 
-<img src="Screenshots/03-dynamodb-table.png" width="800">
-
----
-
-## AWS Lambda
-
-<img src="Screenshots/04-lambda-function.png" width="800">
+![Chatbot Response](Screenshots/2-chatbot-response.PNG)
 
 ---
 
-## Amazon API Gateway
+## 3. Amazon DynamoDB
 
-<img src="Screenshots/05-api-gateway.png" width="800">
+![DynamoDB](Screenshots/3-dynamodb-table.PNG)
 
----
-
-## Amazon S3
-
-<img src="Screenshots/06-s3-bucket.png" width="800">
+![DynamoDB](Screenshots/4-dynamodb-table.PNG)
 
 ---
 
-## Static Website Hosting
+## 4. AWS Lambda
 
-<img src="Screenshots/07-s3-static-hosting.png" width="800">
+![Lambda](Screenshots/5-lambda-function.PNG)
 
----
+![Lambda](Screenshots/6-lambda-function.PNG)
 
-## Amazon CloudFront
-
-<img src="Screenshots/08-cloudfront.png" width="800">
+![Lambda](Screenshots/7-lambda-function.PNG)
 
 ---
 
-## Postman API Testing
+## 5. Amazon API Gateway
 
-<img src="Screenshots/09-postman-api-test.png" width="800">
+![API Gateway](Screenshots/8-api-gateway.PNG)
 
----
+![API Gateway](Screenshots/9-api-gateway.PNG)
 
-## IAM Role
-
-<img src="Screenshots/10-iam-role.png" width="800">
+![API Gateway](Screenshots/10-api-gateway.PNG)
 
 ---
 
-## Architecture Diagram
+## 6. Amazon S3 Bucket
 
-<img src="Screenshots/11-architecture-diagram.png" width="800">
+![S3 Bucket](Screenshots/11-s3-bucket.PNG)
+
+![S3 Bucket](Screenshots/12-s3-bucket.PNG)
 
 ---
 
-## GitHub Repository
+## 7. Static Website Hosting
 
-<img src="Screenshots/12-github-repository.png" width="800">
+![S3 Hosting](Screenshots/13-s3-hosting.PNG)
+
+![S3 Hosting](Screenshots/14-s3-hosting.PNG)
+
+---
+
+## 8. Amazon CloudFront
+
+![CloudFront](Screenshots/15-cloudfront.PNG)
+
+![CloudFront](Screenshots/16-cloudfront.PNG)
+
+---
+
+## 9. API Testing using Postman
+
+![Postman](Screenshots/17-postman-test.PNG)
+
+![Postman](Screenshots/18-postman-test.PNG)
+
+![Postman](Screenshots/19-postman-test.PNG)
+
+![Postman](Screenshots/20-postman-test.PNG)
+
+---
+
+## 10. IAM Configuration
+
+![IAM](Screenshots/21-IAM.PNG)
+
+![IAM](Screenshots/22-IAM.PNG)
 
 ---
 
 # ▶️ Installation
 
-### Clone the Repository
+## Clone Repository
 
 ```bash
 git clone https://github.com/ruchi1792/CodeAlpha_AI-Website-Chatbot.git
 ```
 
-### Open the Project
+## Open Project
 
 ```bash
 cd AI-Website-Chatbot
 ```
 
-### Run the Website
+## Run Website
 
-Open `frontend/index.html` using **VS Code Live Server** or deploy the frontend to **Amazon S3 Static Website Hosting**.
+Open:
+
+```
+frontend/index.html
+```
+
+using **VS Code Live Server** or deploy it using **Amazon S3 Static Website Hosting**.
 
 ---
 
 # 📚 Learning Outcomes
 
-This project helped me gain practical experience in:
+This project helped me learn:
 
-- Serverless Application Development
-- AWS Lambda Functions
+- AWS Lambda
 - Amazon API Gateway
 - Amazon DynamoDB
-- Amazon S3 Static Website Hosting
+- Amazon S3
 - Amazon CloudFront
+- Serverless Architecture
 - REST API Development
 - Frontend and Backend Integration
 - Git & GitHub
@@ -242,12 +247,12 @@ This project helped me gain practical experience in:
 
 # 🔮 Future Enhancements
 
-- Integrate Generative AI (Amazon Bedrock/OpenAI)
-- Voice-enabled chatbot
-- Multi-language support
+- AI-powered chatbot using Amazon Bedrock/OpenAI
+- Voice assistant support
+- Multiple language support
 - User authentication
-- Chat history storage
-- AI-based recommendations
+- Chat history
+- Analytics dashboard
 
 ---
 
@@ -259,10 +264,10 @@ This project helped me gain practical experience in:
 
 GitHub: https://github.com/ruchi1792
 
-LinkedIn: *(Add your LinkedIn profile URL here)*
+LinkedIn: *(Add your LinkedIn profile link)*
 
 ---
 
 # 📄 License
 
-This project was developed for educational purposes as part of the **CodeAlpha Cloud Computing Internship**.
+This project is developed for educational purposes as part of the **CodeAlpha Cloud Computing Internship**.
